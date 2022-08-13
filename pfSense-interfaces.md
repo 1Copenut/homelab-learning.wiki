@@ -1,8 +1,8 @@
-I always find myself needing the same few rules. I use pfSense (or will be) for building firewalls, so the format of these rules will be structured using pfSense's column flow. Rules match from top to bottom, so I'll assume these rules are added to the bottom of your own interface rules.
+I always find myself needing the same few rules. I use pfSense (or will be) for building firewalls, so the format of these rules will be structured using pfSense's column flow. Rules match from top to bottom, so I'll assume these rules are added to the **bottom** of your own interface rules.
 
 A word of note, for me and maybe for you. The **Source** represents traffic from a device, server, something on THIS interface. The **Destination** is where that traffic wants to go. Remember that and these rules will make a lot more sense.
 
-Any firewall rules you need to allow traffic on this [interface](https://docs.netgate.com/pfsense/en/latest/interfaces/configure.html) should be added above these.
+### Inter-LAN basic rules
 
 | Rule Type | Protocol | Source | Port | Destination | Port | Gateway | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- |
