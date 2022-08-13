@@ -2,7 +2,7 @@ I always find myself needing the same few rules. I use pfSense (or will be) for 
 
 A word of note, for me and maybe for you. The **Source** represents traffic from a device, server, something on THIS interface. The **Destination** is where that traffic wants to go. Remember that and these rules will make a lot more sense.
 
-Any firewall rules you need to allow traffic on this interface should be added above these.
+Any firewall rules you need to allow traffic on this [interface](https://docs.netgate.com/pfsense/en/latest/interfaces/configure.html) should be added above these.
 
 | Rule Type | Protocol | Source | Port | Destination | Port | Gateway | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- |
