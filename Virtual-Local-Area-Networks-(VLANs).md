@@ -9,3 +9,9 @@ I like VLANs. They help me reason about the network in smaller bites and segment
 I learned about the concept of micro-segmenting a network from the article [Ubiquiti - Configure micro-segmentation for IoT devices](https://robpickering.com/ubiquiti-configure-micro-segmentation-for-iot-devices/) by Rob Pickering. He felt the same way I do about IoT devices; they need a home of their own on the network. When you consider how many toasters, refrigerators, washers, thermostats, game consoles, etc. are connected to the Internet and how many of them might still be using Telnet to phone home, you'll want to segment them too.
 
 If you're wondering, [Telnet is an unencrypted communication protocol](https://en.wikipedia.org/wiki/Telnet#Security). Usernames and passwords are transmitted in plain text. Which doesn't mean your network is going to be compromised, but it doesn't help. I would rather any devices squawking across the Internet be in a locked digital room. By creating an IoT VLAN and restricting [RFC 1918](https://datatracker.ietf.org/doc/html/rfc1918) traffic in or out, I improve the security stance by only letting IoT VLAN devices talk amongst themselves.
+
+### Configuring VLANs correctly on physical switches
+
+#### Importance of
+
+#### VLAN hopping
