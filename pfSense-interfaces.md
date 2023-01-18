@@ -7,5 +7,6 @@ A word of note, for me and maybe for you. The **Source** represents traffic from
 | Rule Type | Protocol | Source | Port | Destination | Port | Gateway | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Reject | IPv4v6* | * | * | [RCF 1918 alias](https://docs.netgate.com/pfsense/en/latest/firewall/aliases.html#network-aliases) | * | * | Deny access to any other RFC 1918 networks |
+| Allow | IPv4 TCP | `YOUR_IP_RANGE_AND_CIDR` | * | * | 80 (HTTP) | * | Allow access to the Internet |
 | Allow | IPv4 TCP | `YOUR_IP_RANGE_AND_CIDR` | * | * | 443 (HTTPS) | * | Allow access to the Internet |
 | Reject | IPv4v6* | * | * | * | * | * | Explicit deny all |
