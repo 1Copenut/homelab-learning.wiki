@@ -15,3 +15,8 @@ If you're wondering, [Telnet is an unencrypted communication protocol](https://e
 #### Importance of
 
 #### VLAN hopping
+
+## pfSense VLAN setup
+This was my first foray into VLANs for pfSense (the homelab). I opted for open-vSwitch bridges because they are easy to set up and create TAP ports for monitoring all traffic using tools like Security Onion. This section is specific to my experience setting up pfSense VLANs on Proxmox, but should dovetail nicely for ESXi or other hypervisors. YMMV.
+
+I followed the guide [VLANs with Proxmox and pfSense](https://www.laroberto.com/vlans-with-proxmox-and-pfsense/) to establish 4 VLANs. These give me a nice division of labor for management, SIEM, servers, and a vuln lab. Having traffic segmented by responsibility allows me to write granular firewall rules for each firewall and retain the ability to write a global inter-VLAN `reject all` rule.
